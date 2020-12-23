@@ -119,3 +119,14 @@ In an array of room objects 'compare' defines the property to be used in compari
 
 ### acceptInvitation
 
+## Index
+
+## Chat
+
+## Landing
+
+## Mainvid
+
+## Sidebar
+
+## Snackbar
