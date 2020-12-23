@@ -121,7 +121,19 @@ In an array of room objects 'compare' defines the property to be used in compari
 
 ## Index
 
+### Express
+
+### Helmet
+
+### RateLimit
+
+### SlowDown
+
+### Socket.io
+
 ## Chat
+
+### Socket.on
 
 ## Landing
 
