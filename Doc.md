@@ -81,7 +81,7 @@ Lets a client join a room only if the following conditions are met:
 
 4- If the room is password protected, does the supplied password field match
 
-### genericRoomresponse
+### genericRoomResponse
 
 'response' specifies what socket.on handler the message belongs, 'success' is whether the request was successful or not, 'reason' is an empty string if
 the request is successful,and if not, it will specify the cause.
