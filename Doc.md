@@ -23,5 +23,63 @@ Removes an element with given index from the given array.
 It takes in client names object, user name, and the socket id of the requesting socket.
 Sets the name as socket id => name pair in the object.
 
+## validateName
 
+Checks whether clientNames have the name already or not and responds respectively
 
+## getClientList
+
+sends the list of clients to requesting socket excluding itself
+
+## handleDisconnect
+
+Removes client from clients, clientNames and subscriptions. Calls helper functions to update the room the user was associated with.
+
+## handleConnection
+
+Adds client to clients 
+
+## sendMessage
+
+Emits either room or individual message depending on the supplied recipient properties
+
+## getClientNames
+
+Sends clientNames
+
+## processRoom
+
+Creates room if the following conditions are met:
+
+1- If the room name is a non-empty string and its length does not exceed 50 characters
+
+2- If the room description is a non-empty string and its length does not exceed 50 characters
+
+3- If the capacity is an integer greater than zero and less than or equal to 100
+
+4- If the room name does not already exists 
+
+## getRooms
+
+Sends the list of rooms in a filtered fashion to protect fields such as room password
+
+## getSubscriptions
+
+Sends the list of subscriptions
+
+## joinRoom
+
+Lets a client join a room only if the following conditions are met:
+
+1- If the request is made for a valid room
+
+2- If the user is not already subscribed to a room
+
+3- If the target room has available space
+
+4- If the room is password protected, does the supplied password field match
+
+## genericRoomresponse
+
+'response' specifies what socket.on handler the message belongs, 'success' is whether the request was successful or not, 'reason' is an empty string if
+the request is successful,and if not, it will specify the cause.
