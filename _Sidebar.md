@@ -81,7 +81,7 @@
  <li>
  <a href="../wiki/Doc#SlowDown">Slow Down</a> </li>
  <li>
- <a href="../wiki/Doc#socket.io">Socket.io</a> </li>
+ <a href="../wiki/Doc#socketio">Socket.io</a> </li>
  </ol>
  </details>
  </li>
@@ -90,7 +90,7 @@
  <summary><a href="../wiki/Doc#Chat">Chat</a></summary> <ol>
  <li>
  <details>
- <summary><a href="../wiki/Doc#Socket.on">Socket.on</a></summary> <ol>
+ <summary><a href="../wiki/Doc#Socketon">Socket.on</a></summary> <ol>
  <li>
  <a href="../wiki/Doc#validateNameResponse">validateNameResponse</a> </li>
  <li>
