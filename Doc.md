@@ -85,3 +85,37 @@ Lets a client join a room only if the following conditions are met:
 
 'response' specifies what socket.on handler the message belongs, 'success' is whether the request was successful or not, 'reason' is an empty string if
 the request is successful,and if not, it will specify the cause.
+
+### checkSub
+
+If the client is subscribed to a room sends a message to socket.on handler corresponding to sockmsg and returns false, if not then it returns true.
+
+### searchRoom
+
+In an array of room objects 'compare' defines the property to be used in comparison and
+'to' is the value that will be compared returns the resulting index, -1 if not found.
+
+### handleRoomAction
+
+### disbandRoom
+
+### transferOwner
+
+### kickUser
+
+### handleAutoRoomTransfer
+
+### handleMemberCount
+
+### sendRoomAlert
+
+### clearRoom
+
+### getSyncInfo
+
+### setSyncInfo
+
+### handleInvitation
+
+### acceptInvitation
+
