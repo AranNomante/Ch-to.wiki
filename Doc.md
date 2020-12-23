@@ -135,9 +135,115 @@ In an array of room objects 'compare' defines the property to be used in compari
 
 ### Socket.on
 
+#### validateNameResponse
+
+#### updateClientList
+
+#### updateClientNames
+
+#### newmsg
+
+#### sendRoomResponse
+
+#### updateRooms
+
+#### updateSubs
+
+#### joinRoomResponse
+
+#### room_action_response
+
+#### roomalert
+
+#### invitation
+
+### getClientInfo
+
+### refreshUsers
+
+### checkActiveChat
+
+### refreshRooms
+
+### sendMessage_c
+
+### switchChats
+
+### msgBuilder
+
+### scrollToBottom
+
+### chatUserAction
+
+### roomTabAction
+
+### roomJoin
+
+### createRoom
+
+### sendRoom
+
+### updateRoomMembers
+
+### getRoomMembers
+
+### closeModal
+
+### updateActiveRoom
+
+### handleRoomAction_c
+
+### filterTab
+
+### filter
+
+### handleInvite
+
+### handleSnackInteraction
+
 ## Landing
 
 ## Mainvid
+
+### Youtube
+
+### onYouTubeIframeAPIReady
+
+### initPlayer
+
+### onPlayerReady
+
+### onPlayerStateChange
+
+### onPlayerError
+
+### extractYTid
+
+### setState
+
+### setAllstates
+
+### getPlayState
+
+### organizeVidDisplay
+
+### loadAll
+
+### loadIndividual
+
+### resetVideoInputs
+
+### setPlayerTitle
+
+### synchronizePlayers
+
+### coolRound
+
+### getDesiredTime
+
+### syncInfo
+
+### validRoom
 
 ## Sidebar
 
