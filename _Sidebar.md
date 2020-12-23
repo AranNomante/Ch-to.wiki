@@ -1,171 +1,178 @@
 <ol>
-  <li> 
-
-[Home](https://github.com/AranNomante/Ch-to/wiki) 
-</li>
-  <li> 
-<details>
-<summary>
-
-[Documentation](https://github.com/AranNomante/Ch-to/wiki/Doc)
-</summary> 
-
-<ol>
-<li>
-
-[Functions](https://github.com/AranNomante/Ch-to/wiki/Doc#functions)
-<ol>
-<li>
-
-[safeSanitize](https://github.com/AranNomante/Ch-to/wiki/Doc#safeSanitize)
-</li>
-<li>
-
-[getSocketID](https://github.com/AranNomante/Ch-to/wiki/Doc#getsocketid)
-</li>
-<li>
-
-[getKeyByValue](https://github.com/AranNomante/Ch-to/wiki/Doc#getkeybyvalue)
-</li>
-<li>
-
-[removeArrayElem](https://github.com/AranNomante/Ch-to/wiki/Doc#removeArrayElem)
-</li>
-<li>
-
-[setName](https://github.com/AranNomante/Ch-to/wiki/Doc#setName)
-</li>
-<li>
-
-[validateName](https://github.com/AranNomante/Ch-to/wiki/Doc#validatename)
-</li>
-<li>
-
-[getClientList](https://github.com/AranNomante/Ch-to/wiki/Doc#getclientlist)
-</li>
-<li>
-
-[handleDisconnect](https://github.com/AranNomante/Ch-to/wiki/Doc#handledisconnect)
-</li>
-<li>
-
-[handleDisconnect](https://github.com/AranNomante/Ch-to/wiki/Doc#handledisconnect)
-</li>
-<li>
-
-[handleConnection](https://github.com/AranNomante/Ch-to/wiki/Doc#handleconnection)
-</li>
-<li>
-
-[sendMessage](https://github.com/AranNomante/Ch-to/wiki/Doc#sendmessage)
-</li>
-<li>
-
-[getClientNames](https://github.com/AranNomante/Ch-to/wiki/Doc#getclientnames)
-</li>
-<li>
-
-[processRoom](https://github.com/AranNomante/Ch-to/wiki/Doc#processroom)
-</li>
-<li>
-
-[getRooms](https://github.com/AranNomante/Ch-to/wiki/Doc#getrooms)
-</li>
-<li>
-
-[getSubscriptions](https://github.com/AranNomante/Ch-to/wiki/Doc#getsubscriptions)
-</li>
-<li>
-
-[joinRoom](https://github.com/AranNomante/Ch-to/wiki/Doc#joinroom)
-</li>
-<li>
-
-[genericRoomResponse](https://github.com/AranNomante/Ch-to/wiki/Doc#genericroomresponse)
-</li>
-<li>
-
-[checkSub](https://github.com/AranNomante/Ch-to/wiki/Doc#checksub)
-</li>
-<li>
-
-[searchRoom](https://github.com/AranNomante/Ch-to/wiki/Doc#searchroom)
-</li>
-<li>
-
-[handleRoomAction](https://github.com/AranNomante/Ch-to/wiki/Doc#handleroomaction)
-</li>
-<li>
-
-[disbandRoom](https://github.com/AranNomante/Ch-to/wiki/Doc#disbandroom)
-</li>
-<li>
-
-[transferOwner](https://github.com/AranNomante/Ch-to/wiki/Doc#transferowner)
-</li>
-<li>
-
-[kickUser](https://github.com/AranNomante/Ch-to/wiki/Doc#kickuser)
-</li>
-<li>
-
-[handleAutoRoomTransfer](https://github.com/AranNomante/Ch-to/wiki/Doc#handleautoroomtransfer)
-</li>
-<li>
-
-[handleMemberCount](https://github.com/AranNomante/Ch-to/wiki/Doc#handlemembercount)
-</li>
-<li>
-
-[sendRoomAlert](https://github.com/AranNomante/Ch-to/wiki/Doc#sendroomalert)
-</li>
-<li>
-
-[clearRoom](https://github.com/AranNomante/Ch-to/wiki/Doc#clearroom)
-</li>
-<li>
-
-[getSyncInfo](https://github.com/AranNomante/Ch-to/wiki/Doc#getsyncinfo)
-</li>
-<li>
-
-[setSyncInfo](https://github.com/AranNomante/Ch-to/wiki/Doc#setsyncinfo)
-</li>
-<li>
-
-[handleInvitation](https://github.com/AranNomante/Ch-to/wiki/Doc#handleinvitation)
-</li>
-<li>
-
-[acceptInvitation](https://github.com/AranNomante/Ch-to/wiki/Doc#acceptinvitation)
-</li>
-</ol> 
-</li>
-<li>
-
-[Index](https://github.com/AranNomante/Ch-to/wiki/Doc#index) 
-</li>
-<li>
-
-[Chat](https://github.com/AranNomante/Ch-to/wiki/Doc#chat) 
-</li>
-<li>
-
-[Landing](https://github.com/AranNomante/Ch-to/wiki/Doc#landing) 
-</li>
-<li>
-
-[Mainvid](https://github.com/AranNomante/Ch-to/wiki/Doc#mainvid) 
-</li>
-<li>
-
-[Sidebar](https://github.com/AranNomante/Ch-to/wiki/Doc#sidebar) 
-</li>
-<li>
-
-[Snackbar](https://github.com/AranNomante/Ch-to/wiki/Doc#snackbar) 
-</li>
-</ol>
-</li>
-</details>
-</ol>
+ <li>
+ <a href="/wiki">Home</a>
+ </li>
+ <li>
+ <details>
+ <summary><a href="/wiki/Doc">Documentation</a></summary> <ol>
+ <li>
+ <details>
+ <summary><a href="/wiki/Doc#Functions">Functions</a></summary> <ol>
+ <li>
+ <a href="/wiki/Doc#safeSanitize">safeSanitize</a> </li>
+ <li>
+ <a href="/wiki/Doc#getSocketID">getSocketID</a> </li>
+ <li>
+ <a href="/wiki/Doc#getKeyByValue">getKeyByValue</a> </li>
+ <li>
+ <a href="/wiki/Doc#removeArrayElem">removeArrayElem</a> </li>
+ <li>
+ <a href="/wiki/Doc#setName">setName</a> </li>
+ <li>
+ <a href="/wiki/Doc#validateName">validateName</a> </li>
+ <li>
+ <a href="/wiki/Doc#getClientList">getClientList</a> </li>
+ <li>
+ <a href="/wiki/Doc#getClientList">handleDisconnect</a> </li>
+ <li>
+ <a href="/wiki/Doc#handleConnection">handleConnection</a> </li>
+ <li>
+ <a href="/wiki/Doc#sendMessage">sendMessage</a> </li>
+ <li><a href="/wiki/Doc#getClientNames">getClientNames</a> </li>
+ <li>
+ <a href="/wiki/Doc#processRoom">processRoom</a> </li>
+ <li>
+ <a href="/wiki/Doc#getRooms">getRooms</a> </li>
+ <li>
+ <a href="/wiki/Doc#getsubscriptions">getSubscriptions</a> </li>
+ <li>
+ <a href="/wiki/Doc#joinRoom">joinRoom</a> </li>
+ <li>
+ <a href="/wiki/Doc#genericRoomResponse">genericRoomResponse</a> </li>
+ <li>
+ <a href="/wiki/Doc#checkSub">checkSub</a> </li>
+ <li>
+ <a href="/wiki/Doc#searchRoom">searchRoom</a> </li>
+ <li>
+ <a href="/wiki/Doc#handleRoomAction">handleRoomAction</a> </li>
+ <li>
+ <a href="/wiki/Doc#disbandRoom">disbandRoom</a> </li>
+ <li>
+ <a href="/wiki/Doc#transferOwner">transferOwner</a> </li>
+ <li>
+ <a href="/wiki/Doc#kickUser">kickUser</a> </li>
+ <li>
+ <a href="/wiki/Doc#handleAutoRoomTransfer">handleAutoRoomTransfer</a> </li>
+ <li>
+ <a href="/wiki/Doc#handleMemberCount">handleMemberCount</a> </li>
+ <li>
+ <a href="/wiki/Doc#sendRoomAlert">sendRoomAlert</a> </li>
+ <li>
+ <a href="/wiki/Doc#clearRoom">clearRoom</a> </li>
+ <li>
+ <a href="/wiki/Doc#getSyncInfo">getSyncInfo</a> </li>
+ <li>
+ <a href="/wiki/Doc#setSyncInfo">setSyncInfo</a> </li>
+ <li>
+ <a href="/wiki/Doc#handleInvitation">handleInvitation</a> </li>
+ <li>
+ <a href="/wiki/Doc#acceptInvitation">acceptInvitation</a> </li>
+ </ol>
+ </details>
+ </li>
+ <li>
+ <details>
+ <summary><a href="/wiki/Doc#Index">Index</a></summary> <ol>
+ <li>
+ <a href="/wiki/Doc#Express">Express</a> </li>
+ <li>
+ <a href="/wiki/Doc#Helmet">Helmet</a> </li>
+ <li>
+ <a href="/wiki/Doc#RateLimit">Rate Limit</a> </li>
+ <li>
+ <a href="/wiki/Doc#SlowDown">Slow Down</a> </li>
+ <li>
+ <a href="/wiki/Doc#socket.io">Socket.io</a> </li>
+ </ol>
+ </details>
+ </li>
+ <li>
+ <details>
+ <summary><a href="/wiki/Doc#Chat">Chat</a></summary> <ol>
+ <li>
+ <details>
+ <summary><a href="/wiki/Doc#Socket.on">Socket.on</a></summary> <ol>
+ <li>
+ <a href="/wiki/Doc#validateNameResponse">validateNameResponse</a> </li>
+ <li>
+ <a href="/wiki/Doc#updateClientList">updateClientList</a> </li>
+ <li>
+ <a href="/wiki/Doc#updateClientNames">updateClientNames</a> </li>
+ <li>
+ <a href="/wiki/Doc#newmsg">newmsg</a> </li>
+ <li>
+ <a href="/wiki/Doc#sendRoomResponse">sendRoomResponse</a> </li>
+ <li>
+ <a href="/wiki/Doc#updateRooms">updateRooms</a> </li>
+ <li>
+ <a href="/wiki/Doc#updateSubs">updateSubs</a> </li>
+ <li>
+ <a href="/wiki/Doc#joinRoomResponse">joinRoomResponse</a> </li>
+ <li>
+ <a href="/wiki/Doc#room_action_response">room action response</a> </li>
+ <li>
+ <a href="/wiki/Doc#roomalert">roomalert</a> </li>
+ <li>
+ <a href="/wiki/Doc#invitation">invitation</a> </li>
+ </ol>
+ </details>
+ </li>
+ <li>
+ <a href="/wiki/Doc#getClientInfo">getClientInfo</a> </li>
+ <li>
+ <a href="/wiki/Doc#refreshUsers">refreshUsers</a> </li>
+ <li>
+ <a href="/wiki/Doc#checkActiveChat">checkActiveChat</a> </li>
+ <li>
+ <a href="/wiki/Doc#refreshRooms">refreshRooms</a> </li>
+ <li>
+ <a href="/wiki/Doc#sendMessage_c">sendMessage</a> </li>
+ <li>
+ <a href="/wiki/Doc#switchChats">switchChats</a> </li>
+ <li>
+ <a href="/wiki/Doc#msgBuilder">msgBuilder</a> </li>
+ <li>
+ <a href="/wiki/Doc#scrollToBottom">scrollToBottom</a> </li>
+ <li>
+ <a href="/wiki/Doc#chatUserAction">chatUserAction</a> </li>
+ <li>
+ <a href="/wiki/Doc#roomTabAction">roomTabAction</a> </li>
+ <li>
+ <a href="/wiki/Doc#roomJoin">roomJoin</a> </li>
+ <li>
+ <a href="/wiki/Doc#createRoom">createRoom</a> </li>
+ <li>
+ <a href="/wiki/Doc#sendRoom">sendRoom</a> </li>
+ <li>
+ <a href="/wiki/Doc#updateRoomMembers">updateRoomMembers</a> </li>
+ <li>
+ <a href="/wiki/Doc#getRoomMembers">getRoomMembers</a> </li>
+ <li>
+ <a href="/wiki/Doc#closeModal">closeModal</a> </li>
+ <li>
+ <a href="/wiki/Doc#updateActiveRoom">updateActiveRoom</a> </li>
+ <li>
+ <a href="/wiki/Doc#handleRoomAction_c">handleRoomAction</a> </li>
+ <li>
+ <a href="/wiki/Doc#filterTab">filterTab</a> </li>
+ <li>
+ <a href="/wiki/Doc#filter">filter</a> </li>
+ <li>
+ <a href="/wiki/Doc#handleInvite">handleInvite</a> </li>
+ <li>
+ <a href="/wiki/Doc#handleSnackInteraction">handleSnackInteraction</a> </li>
+ </ol>
+ </details>
+ </li>
+ <li>
+ <a href="/wiki/Doc#Landing">Landing</a> </li>
+ <li>
+ <a href="/wiki/Doc#Mainvid">Mainvid</a> </li>
+ <li>
+ <a href="/wiki/Doc#Sidebar">Sidebar</a> </li>
+ <li>
+ <a href="/wiki/Doc#Snackbar">Snackbar</a> </li>
+ </ol>
+ </li>
+ </details>
+ </ol>
