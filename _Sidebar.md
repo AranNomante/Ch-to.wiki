@@ -1,7 +1,6 @@
 <ol>
  <li>
- <a href="../wiki">Home</a>
- </li>
+ <a href="../wiki">Home</a> </li>
  <li>
  <details>
  <summary><a href="../wiki/Doc">Documentation</a></summary> <ol>
@@ -167,7 +166,51 @@
  <li>
  <a href="../wiki/Doc#Landing">Landing</a> </li>
  <li>
- <a href="../wiki/Doc#Mainvid">Mainvid</a> </li>
+ <details>
+ <summary><a href="../wiki/Doc#Mainvid">Mainvid</a></summary> <ol>
+ <li>
+ <a href="../wiki/Doc#YouTube">YouTube</a> </li>
+ <li>
+ <a href="../wiki/Doc#onYouTubeIframeAPIReady">onYouTubeIframeAPIReady</a> </li>
+ <li>
+ <a href="../wiki/Doc#initPlayer">initPlayer</a> </li>
+ <li>
+ <a href="../wiki/Doc#onPlayerReady">onPlayerReady</a> </li>
+ <li>
+ <a href="../wiki/Doc#onPlayerStateChange">onPlayerStateChange</a> </li>
+ <li>
+ <a href="../wiki/Doc#onPlayerError">onPlayerError</a> </li>
+ <li>
+ <a href="../wiki/Doc#extractYTid">extractYTid</a> </li>
+ <li>
+ <a href="../wiki/Doc#setState">setState</a> </li>
+ <li>
+ <a href="../wiki/Doc#setAllstates">setAllstates</a> </li>
+ <li>
+ <a href="../wiki/Doc#getPlayState">getPlayState</a> </li>
+ <li>
+ <a href="../wiki/Doc#organizeVidDisplay">organizeVidDisplay</a> </li>
+ <li>
+ <a href="../wiki/Doc#loadAll">loadAll</a> </li>
+ <li>
+ <a href="../wiki/Doc#loadIndividual">loadIndividual</a> </li>
+ <li>
+ <a href="../wiki/Doc#resetVideoInputs">resetVideoInputs</a> </li>
+ <li>
+ <a href="../wiki/Doc#setPlayerTitle">setPlayerTitle</a> </li>
+ <li>
+ <a href="../wiki/Doc#synchronizePlayers">synchronizePlayers</a> </li>
+ <li>
+ <a href="../wiki/Doc#coolRound">coolRound</a> </li>
+ <li>
+ <a href="../wiki/Doc#getDesiredTime">getDesiredTime</a> </li>
+ <li>
+ <a href="../wiki/Doc#syncInfo">syncInfo</a> </li>
+ <li>
+ <a href="../wiki/Doc#validRoom">validRoom</a> </li>
+ </ol>
+ </details>
+ </li>
  <li>
  <a href="../wiki/Doc#Sidebar">Sidebar</a> </li>
  <li>
