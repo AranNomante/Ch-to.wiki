@@ -305,13 +305,24 @@ Checks whether clientNames have the name already or not and responds respectivel
 
 ### Express
 
+https://expressjs.com/
+
 ### Helmet
+
+https://helmetjs.github.io/
 
 ### RateLimit
 
+https://www.npmjs.com/package/express-rate-limit
+
 ### SlowDown
 
+https://www.npmjs.com/package/express-slow-down
+
 ### Socket.io
+
+https://socket.io/
+
 </details>
 
 ## Landing
