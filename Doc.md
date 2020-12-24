@@ -6,42 +6,87 @@
 
 ### chatUserAction
 
+When a chat user is clicked initiates switch chat and sets the active object.
+
 ### checkActiveChat 
+
+Checks whether an active object is present and displays/hides chat input respectively.
 
 ### closeModal
 
+Closes modal when an outside click is made (out of modal content).
+
 ### createRoom
+
+Displays createRoom modal.
 
 ### filter
 
+Calls filterTab on user input in search bars.
+
 ### filterTab
+
+Depending on the search input id it filters users/rooms that includes the input text.
 
 ### getClientInfo
 
+The backbone of the chatting system, it updates everything on an interval.
+
 ### getRoomMembers
+
+Returns an array of members who are currently in the same room as user.
 
 ### handleInvite
 
+Gathers required info and emits an invitation.
+
 ### handleRoomAction_c
+
+Sends the intent to server when a room action button is clicked.
 
 ### handleSnackInteraction
 
+Currently used for handling of accepting incoming invitations.
+
 ### msgBuilder
+
+Builds a html string to be appended to chat panel. 
 
 ### refreshRooms
 
+Refreshes visual presentation of rooms in the following order:
+
+1- Active/Subscribed Room
+2- Message Alert Room
+3- Room 
+
 ### refreshUsers
+
+Refreshes visual presentation of users in the following order:
+
+1- Active User (In chat panel)
+2- Message Alert User
+3- User
 
 ### roomJoin
 
+Called when a subscribed room is clicked sets the active object to a room.
+
 ### roomTabAction
 
+If subscribed calls roomJoin, if not and already subscribed to another room alerts the user, and if else it will open up a join modal for room.
 
 ### scrollToBottom
 
+Scrolls down to bottom of the element(s) with given class name.
+
 ### sendMessage_c
 
+Sends the user message to server and updates the visual interface as well.
+
 ### sendRoom
+
+Sends a room entry request to server.
 
 ### Socket.on
 <details>
@@ -49,32 +94,61 @@
 
 #### invitation
 
+Displays an invitation snackbar on invitation request to user.
+
 #### joinRoomResponse
+
+Informs the user about user's join request for a room.
 
 #### newmsg
 
+Handles new messages from rooms and users
+
 #### room_action_response
+
+Informs the user about user's room action result.
 
 #### roomalert
 
+Informs the user about a room event.
+
 #### sendRoomResponse
+
+Informs the user about user's room creation request.
 
 #### updateClientList
 
+Updates client list.
+
 #### updateClientNames
+
+Updates client names.
 
 #### updateRooms
 
+Updates rooms.
+
 #### updateSubs
 
+Updates subscriptions.
+
 #### validateNameResponse
+
+Validates username.
+
 </details>
 
 ### switchChats
 
+Switches the chat panel to a new or existing one.
+
 ### updateActiveRoom
 
+Updates active room information panel.
+
 ### updateRoomMembers
+
+Updates active room member information.
 
 </details>
 
