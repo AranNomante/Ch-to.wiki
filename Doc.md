@@ -331,42 +331,79 @@ https://socket.io/
 
 ### coolRound
 
+Rounds a number to two decimal places and prevents faulty rounding.
+
 ### extractYTid
+
+Extracts the youtube video id from a given youtube video url.
 
 ### getDesiredTime
 
+Currently returns the second argument but the process can change due to optimizations.
+
 ### getPlayState
+
+Returns the corresponding string of a state signal.
 
 ### initPlayer
 
+Initializes a Youtube player.
+
 ### loadAll
+
+Loads a single youtube video to all players.
 
 ### loadIndividual
 
+Loads non-empty url fields to their respective players.
+
 ### onPlayerError
+
+Handles 150 error which is simply a video that does not allow embeds.
 
 ### onPlayerReady
 
+Mutes players on ready and runs helper functions.
+
 ### onPlayerStateChange
+
+Calls helper functions and if the player is playing a video for the first time pauses it and rewinds to start.
 
 ### onYouTubeIframeAPIReady
 
+Initializes all players.
+
 ### organizeVidDisplay
+
+Resizes video players based on the current shown count.
 
 ### resetVideoInputs
 
+Resets the url fields.
+
 ### setAllstates
+
+Sets all control states.
 
 ### setPlayerTitle
 
+Sets player title visually.
+
 ### setState
+
+Sets a state of a player.
 
 ### synchronizePlayers
 
+Synchronization functions only when the player state is one of 'PLAYING','ENDED','PAUSED' and it matches the target player.
+
 ### syncInfo
+
+If the user is an owner then it will send the player statuses and if the user is only subscribed it will receive the owner's player statuses.
 
 ### validRoom
 
-### Youtube
+Returns false if the user is not subscribed or an owner and returns true if the user is not an owner.
+
 
 </details>
