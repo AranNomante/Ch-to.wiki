@@ -1,6 +1,8 @@
 # Documentation
 
 ## Chat
+<details>
+<summary>Content</summary>
 
 ### chatUserAction
 
@@ -42,6 +44,8 @@
 ### sendRoom
 
 ### Socket.on
+<details>
+<summary>Content</summary>
 
 #### invitation
 
@@ -64,6 +68,7 @@
 #### updateSubs
 
 #### validateNameResponse
+</details>
 
 ### switchChats
 
@@ -71,7 +76,11 @@
 
 ### updateRoomMembers
 
+</details>
+
 ## Functions
+<details>
+<summary>Content</summary>
 
 ### safeSanitize
 
@@ -189,8 +198,11 @@ In an array of room objects 'compare' defines the property to be used in compari
 ### handleInvitation
 
 ### acceptInvitation
+</details>
 
 ## Index
+<details>
+<summary>Content</summary>
 
 ### Express
 
@@ -201,11 +213,13 @@ In an array of room objects 'compare' defines the property to be used in compari
 ### SlowDown
 
 ### Socket.io
-
+</details>
 
 ## Landing
 
 ## Mainvid
+<details>
+<summary>Content</summary>
 
 ### Youtube
 
@@ -246,6 +260,7 @@ In an array of room objects 'compare' defines the property to be used in compari
 ### syncInfo
 
 ### validRoom
+</details>
 
 ## Sidebar
 
