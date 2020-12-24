@@ -222,45 +222,46 @@ Checks whether clientNames have the name already or not and responds respectivel
 <details>
 <summary>Content</summary>
 
-### Youtube
-
-### onYouTubeIframeAPIReady
-
-### initPlayer
-
-### onPlayerReady
-
-### onPlayerStateChange
-
-### onPlayerError
+### coolRound
 
 ### extractYTid
 
-### setState
-
-### setAllstates
+### getDesiredTime
 
 ### getPlayState
 
-### organizeVidDisplay
+### initPlayer
 
 ### loadAll
 
 ### loadIndividual
 
+### onPlayerError
+
+### onPlayerReady
+
+### onPlayerStateChange
+
+### onYouTubeIframeAPIReady
+
+### organizeVidDisplay
+
 ### resetVideoInputs
+
+### setAllstates
 
 ### setPlayerTitle
 
+### setState
+
 ### synchronizePlayers
-
-### coolRound
-
-### getDesiredTime
 
 ### syncInfo
 
 ### validRoom
+
+### Youtube
+
 </details>
 
 ## Sidebar
