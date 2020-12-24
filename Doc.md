@@ -82,36 +82,48 @@
 <details>
 <summary>Content</summary>
 
-### safeSanitize
+### acceptInvitation
 
-It is intended for especially the removal of script tags from user inputs.
+### checkSub
 
-It takes an object if it is not a string returns empty string and if it is, it uses sanitizeHtml module to clean up.
+If the client is subscribed to a room sends a message to socket.on handler corresponding to sockmsg and returns false, if not then it returns true.
 
-### getSocketID
+### clearRoom
 
-It is a helper function that is an alternative to 'socket.id'.
+### disbandRoom
+
+### genericRoomResponse
+
+'response' specifies what socket.on handler the message belongs, 'success' is whether the request was successful or not, 'reason' is an empty string if
+the request is successful,and if not, it will specify the cause.
+
+### getClientList
+
+sends the list of clients to requesting socket excluding itself
+
+### getClientNames
+
+Sends clientNames
 
 ### getKeyByValue
 
 Gets the corresponding key from value in an object where values are unique.
 
-### removeArrayElem
+### getRooms
 
-Removes an element with given index from the given array.
+Sends the list of rooms in a filtered fashion to protect fields such as room password
 
-### setName
+### getSocketID
 
-It takes in client names object, user name, and the socket id of the requesting socket.
-Sets the name as socket id => name pair in the object.
+It is a helper function that is an alternative to 'socket.id'.
 
-### validateName
+### getSubscriptions
 
-Checks whether clientNames have the name already or not and responds respectively
+Sends the list of subscriptions
 
-### getClientList
+### getSyncInfo
 
-sends the list of clients to requesting socket excluding itself
+### handleAutoRoomTransfer
 
 ### handleDisconnect
 
@@ -121,33 +133,11 @@ Removes client from clients, clientNames and subscriptions. Calls helper functio
 
 Adds client to clients 
 
-### sendMessage
+### handleInvitation
 
-Emits either room or individual message depending on the supplied recipient properties
+### handleMemberCount
 
-### getClientNames
-
-Sends clientNames
-
-### processRoom
-
-Creates room if the following conditions are met:
-
-1- If the room name is a non-empty string and its length does not exceed 50 characters
-
-2- If the room description is a non-empty string and its length does not exceed 50 characters
-
-3- If the capacity is an integer greater than zero and less than or equal to 100
-
-4- If the room name does not already exists 
-
-### getRooms
-
-Sends the list of rooms in a filtered fashion to protect fields such as room password
-
-### getSubscriptions
-
-Sends the list of subscriptions
+### handleRoomAction
 
 ### joinRoom
 
@@ -161,43 +151,54 @@ Lets a client join a room only if the following conditions are met:
 
 4- If the room is password protected, does the supplied password field match
 
-### genericRoomResponse
+### kickUser
 
-'response' specifies what socket.on handler the message belongs, 'success' is whether the request was successful or not, 'reason' is an empty string if
-the request is successful,and if not, it will specify the cause.
+### processRoom
 
-### checkSub
+Creates room if the following conditions are met:
 
-If the client is subscribed to a room sends a message to socket.on handler corresponding to sockmsg and returns false, if not then it returns true.
+1- If the room name is a non-empty string and its length does not exceed 50 characters
+
+2- If the room description is a non-empty string and its length does not exceed 50 characters
+
+3- If the capacity is an integer greater than zero and less than or equal to 100
+
+4- If the room name does not already exists 
+
+### removeArrayElem
+
+Removes an element with given index from the given array.
+
+### safeSanitize
+
+It is intended for especially the removal of script tags from user inputs.
+
+It takes an object if it is not a string returns empty string and if it is, it uses sanitizeHtml module to clean up.
 
 ### searchRoom
 
 In an array of room objects 'compare' defines the property to be used in comparison and
 'to' is the value that will be compared returns the resulting index, -1 if not found.
 
-### handleRoomAction
+### sendMessage
 
-### disbandRoom
-
-### transferOwner
-
-### kickUser
-
-### handleAutoRoomTransfer
-
-### handleMemberCount
+Emits either room or individual message depending on the supplied recipient properties
 
 ### sendRoomAlert
 
-### clearRoom
+### setName
 
-### getSyncInfo
+It takes in client names object, user name, and the socket id of the requesting socket.
+Sets the name as socket id => name pair in the object.
 
 ### setSyncInfo
 
-### handleInvitation
+### transferOwner
 
-### acceptInvitation
+### validateName
+
+Checks whether clientNames have the name already or not and responds respectively
+
 </details>
 
 ## Index
