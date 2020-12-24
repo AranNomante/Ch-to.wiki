@@ -158,13 +158,19 @@ Updates active room member information.
 
 ### acceptInvitation
 
+Accepts an invitation to a room if the socket is not subscribed and the room is valid and available.
+
 ### checkSub
 
 If the client is subscribed to a room sends a message to socket.on handler corresponding to sockmsg and returns false, if not then it returns true.
 
 ### clearRoom
 
+Unsubscribes all sockets from a room.
+
 ### disbandRoom
+
+Deletes a room and updates the affected systems.
 
 ### genericRoomResponse
 
@@ -173,11 +179,11 @@ the request is successful,and if not, it will specify the cause.
 
 ### getClientList
 
-sends the list of clients to requesting socket excluding itself
+sends the list of clients to requesting socket excluding itself.
 
 ### getClientNames
 
-Sends clientNames
+Sends clientNames.
 
 ### getKeyByValue
 
@@ -185,7 +191,7 @@ Gets the corresponding key from value in an object where values are unique.
 
 ### getRooms
 
-Sends the list of rooms in a filtered fashion to protect fields such as room password
+Sends the list of rooms in a filtered fashion to protect fields such as room password.
 
 ### getSocketID
 
@@ -193,11 +199,15 @@ It is a helper function that is an alternative to 'socket.id'.
 
 ### getSubscriptions
 
-Sends the list of subscriptions
+Sends the list of subscriptions.
 
 ### getSyncInfo
 
+Gets the information on a room owner's players and sends it to client.
+
 ### handleAutoRoomTransfer
+
+In an event where a room owner disconnects or leaves willingly, it decides whether to shut down the room or transfer the ownership.
 
 ### handleDisconnect
 
@@ -205,13 +215,19 @@ Removes client from clients, clientNames and subscriptions. Calls helper functio
 
 ### handleConnection
 
-Adds client to clients 
+Adds client to clients.
 
 ### handleInvitation
 
+Sends the invitation to its recipient.
+
 ### handleMemberCount
 
+When a user leaves the room it decrements the room member count.
+
 ### handleRoomAction
+
+Checks whether the intended action is valid or not and proceeds accordingly.
 
 ### joinRoom
 
@@ -226,6 +242,8 @@ Lets a client join a room only if the following conditions are met:
 4- If the room is password protected, does the supplied password field match
 
 ### kickUser
+
+Forcefully removes a user from a room.
 
 ### processRoom
 
@@ -256,9 +274,11 @@ In an array of room objects 'compare' defines the property to be used in compari
 
 ### sendMessage
 
-Emits either room or individual message depending on the supplied recipient properties
+Emits either room or individual message depending on the supplied recipient properties.
 
 ### sendRoomAlert
+
+Sends a message to subscribed sockets.
 
 ### setName
 
@@ -267,11 +287,15 @@ Sets the name as socket id => name pair in the object.
 
 ### setSyncInfo
 
+Sets the state of a room owner client's players in server to inform subscribers when they turn sync on.
+
 ### transferOwner
+
+Transfers the ownership of a room to another user on request.
 
 ### validateName
 
-Checks whether clientNames have the name already or not and responds respectively
+Checks whether clientNames have the name already or not and responds respectively.
 
 </details>
 
