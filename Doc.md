@@ -1,5 +1,76 @@
 # Documentation
 
+## Chat
+
+### chatUserAction
+
+### checkActiveChat 
+
+### closeModal
+
+### createRoom
+
+### filter
+
+### filterTab
+
+### getClientInfo
+
+### getRoomMembers
+
+### handleInvite
+
+### handleRoomAction_c
+
+### handleSnackInteraction
+
+### msgBuilder
+
+### refreshRooms
+
+### refreshUsers
+
+### roomJoin
+
+### roomTabAction
+
+
+### scrollToBottom
+
+### sendMessage_c
+
+### sendRoom
+
+### Socket.on
+
+#### invitation
+
+#### joinRoomResponse
+
+#### newmsg
+
+#### room_action_response
+
+#### roomalert
+
+#### sendRoomResponse
+
+#### updateClientList
+
+#### updateClientNames
+
+#### updateRooms
+
+#### updateSubs
+
+#### validateNameResponse
+
+### switchChats
+
+### updateActiveRoom
+
+### updateRoomMembers
+
 ## Functions
 
 ### safeSanitize
@@ -131,75 +202,6 @@ In an array of room objects 'compare' defines the property to be used in compari
 
 ### Socket.io
 
-## Chat
-
-### Socket.on
-
-#### validateNameResponse
-
-#### updateClientList
-
-#### updateClientNames
-
-#### newmsg
-
-#### sendRoomResponse
-
-#### updateRooms
-
-#### updateSubs
-
-#### joinRoomResponse
-
-#### room_action_response
-
-#### roomalert
-
-#### invitation
-
-### getClientInfo
-
-### refreshUsers
-
-### checkActiveChat
-
-### refreshRooms
-
-### sendMessage_c
-
-### switchChats
-
-### msgBuilder
-
-### scrollToBottom
-
-### chatUserAction
-
-### roomTabAction
-
-### roomJoin
-
-### createRoom
-
-### sendRoom
-
-### updateRoomMembers
-
-### getRoomMembers
-
-### closeModal
-
-### updateActiveRoom
-
-### handleRoomAction_c
-
-### filterTab
-
-### filter
-
-### handleInvite
-
-### handleSnackInteraction
 
 ## Landing
 
