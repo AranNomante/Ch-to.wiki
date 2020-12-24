@@ -163,9 +163,6 @@
  </ol>
  </details>
  </li>
- <li>
- <a href="../wiki/Doc#Landing">Landing.js</a> </li>
- <li>
  <details>
  <summary><a href="../wiki/Doc#Mainvid">Mainvid.js</a></summary> <ol>
  <li>
@@ -211,10 +208,6 @@
  </ol>
  </details>
  </li>
- <li>
- <a href="../wiki/Doc#Sidebar">Sidebar.js</a> </li>
- <li>
- <a href="../wiki/Doc#Snackbar">Snackbar.js</a> </li>
  </ol>
  </li>
  </details>
