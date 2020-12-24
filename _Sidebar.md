@@ -149,7 +149,7 @@
  </li>
  <li>
  <details>
- <summary><a href="../wiki/Doc#Index">Index</a></summary> <ol>
+ <summary><a href="../wiki/Doc#Index">Index.js</a></summary> <ol>
  <li>
  <a href="../wiki/Doc#Express">Express</a> </li>
  <li>
@@ -164,10 +164,10 @@
  </details>
  </li>
  <li>
- <a href="../wiki/Doc#Landing">Landing</a> </li>
+ <a href="../wiki/Doc#Landing">Landing.js</a> </li>
  <li>
  <details>
- <summary><a href="../wiki/Doc#Mainvid">Mainvid</a></summary> <ol>
+ <summary><a href="../wiki/Doc#Mainvid">Mainvid.js</a></summary> <ol>
  <li>
  <a href="../wiki/Doc#coolRound">coolRound</a> </li>
  <li>
@@ -212,9 +212,9 @@
  </details>
  </li>
  <li>
- <a href="../wiki/Doc#Sidebar">Sidebar</a> </li>
+ <a href="../wiki/Doc#Sidebar">Sidebar.js</a> </li>
  <li>
- <a href="../wiki/Doc#Snackbar">Snackbar</a> </li>
+ <a href="../wiki/Doc#Snackbar">Snackbar.js</a> </li>
  </ol>
  </li>
  </details>
