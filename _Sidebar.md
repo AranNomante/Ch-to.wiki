@@ -149,7 +149,7 @@
  </li>
  <li>
  <details>
- <summary><a href="../wiki/Doc#Index">Index.js</a></summary> <ol>
+ <summary><a href="../wiki/Doc#Index">App.js</a></summary> <ol>
  <li>
  <a href="../wiki/Doc#Express">Express</a> </li>
  <li>
