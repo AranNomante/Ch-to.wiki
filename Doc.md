@@ -325,8 +325,6 @@ https://socket.io/
 
 </details>
 
-## Landing
-
 ## Mainvid
 <details>
 <summary>Content</summary>
@@ -372,7 +370,3 @@ https://socket.io/
 ### Youtube
 
 </details>
-
-## Sidebar
-
-## Snackbar
