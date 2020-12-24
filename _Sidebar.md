@@ -1,6 +1,7 @@
 <ol>
  <li>
- <a href="../wiki">Home</a> </li>
+ <a href="../wiki">Home</a>
+ </li>
  <li>
  <details>
  <summary><a href="../wiki/Doc">Documentation</a></summary> <ol>
@@ -97,8 +98,7 @@
  <a href="../wiki/Doc#genericRoomResponse">genericRoomResponse</a> </li>
  <li>
  <a href="../wiki/Doc#getClientList">getClientList</a> </li>
- <li><a href="../wiki/Doc#getClientNames">getClientNames</a> </li>
- <li>
+ <li><a href="../wiki/Doc#getClientNames">getClientNames</a> </li> <li>
  <a href="../wiki/Doc#getKeyByValue">getKeyByValue</a> </li>
  <li>
  <a href="../wiki/Doc#getRooms">getRooms</a> </li>
@@ -163,6 +163,7 @@
  </ol>
  </details>
  </li>
+ <li>
  <details>
  <summary><a href="../wiki/Doc#Mainvid">Mainvid.js</a></summary> <ol>
  <li>
@@ -205,7 +206,6 @@
  <a href="../wiki/Doc#validRoom">validRoom</a> </li>
  <li>
  <a href="../wiki/Doc#YouTube">YouTube</a> </li>
-</li>
  </ol>
  </details>
  </li>
